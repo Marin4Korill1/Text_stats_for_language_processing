@@ -1,11 +1,3 @@
-# -*- coding: utf-8 -*-
-"""ergasia2_Korilli_M901.ipynb
-
-
-
-Original file is located at
-    https://colab.research.google.com/drive/1ilheLqoxBwHQz1Ps5kIUvTS_2RdbanKn
-"""
 
 def text_stats(text: str) -> dict:
     """ This function returns a dictionary with the text stats."""
@@ -55,6 +47,8 @@ def text_stats(text: str) -> dict:
 
     def get_average_word_length(word_list: list)-> float:
         """ This function returns the average word length of the input text."""
+            if not word_list:
+                return 0.0
         total_len= 0
         for word in word_list:
             total_len= total_len + len(word)
